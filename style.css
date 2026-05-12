@@ -1,0 +1,103 @@
+/* 1. Importando a tipografia do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+/* 2. Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 3. Nossas Variáveis (A Paleta Alerta Industrial) */
+:root {
+    --cor-fundo: #121212;
+    --cor-botao: #1E1E1E;
+    --cor-destaque: #FFD700; /* O Amarelo Eletrizante */
+    --cor-texto: #F5F5F5;
+    --cor-bio: #A0A0A0; /* Cinza claro para o texto de biografia */
+}
+
+/* 4. Estilo Geral do Corpo (Agora com FLEXBOX) */
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: 'Inter', sans-serif;
+    
+    /* Configuração Flexbox para centralizar tudo na tela */
+    display: flex;
+    flex-direction: column; /* Empilha os itens verticalmente */
+    align-items: center; /* Centraliza no eixo cruzado (horizontal) */
+    justify-content: center; /* Centraliza no eixo principal (vertical) */
+    min-height: 100vh; /* Garante que ocupe 100% da altura da tela */
+    padding: 20px;
+}
+/* 5. A Foto de Perfil */
+img {
+    width: 120px;
+    border-radius: 50%; /* Deixa a foto perfeitamente redonda */
+    border: 3px solid var(--cor-destaque); /* A borda amarela de alerta */
+    margin-top: 50px;
+    margin-bottom: 15px;
+}
+/* 5.5 Alinhamento do Cabeçalho */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza a foto e o título */
+    text-align: center; /* Centraliza o texto da biografia */
+    width: 100%;
+}
+
+/* 6. Textos do Cabeçalho */
+h1 {
+    color: var(--cor-destaque);
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: var(--cor-bio);
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+    padding: 0 20px;
+}
+
+/* 7. Limpando a lista padrão */
+nav ul {
+    list-style: none; /* Remove as bolinhas da lista */
+}
+
+/* 8. BOX MODEL e FLEXBOX: Botões Industriais */
+nav a {
+    /* Flexbox para alinhar o ícone e o texto lado a lado perfeitamente */
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    gap: 12px; /* Espaçamento entre o ícone e o texto */
+    
+    background-color: var(--cor-botao);
+    color: var(--cor-texto);
+    text-decoration: none; 
+    padding: 16px 20px; 
+    margin: 15px auto; 
+    width: 100%; 
+    min-width: 280px; /* Garante um tamanho mínimo bom para celular */
+    max-width: 400px; 
+    border: 1px solid #333;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease; 
+}
+/* 9. O Efeito de Choque/Hover no PC */
+nav a:hover {
+    border-color: var(--cor-destaque);
+    color: var(--cor-destaque);
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.15); /* Um brilho suave em volta */
+}
+
+/* 10. Rodapé */
+footer {
+    margin-top: 40px;
+    font-size: 0.8rem;
+    color: #666;
+}
